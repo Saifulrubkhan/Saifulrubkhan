@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Saiful+Khan+%F0%9F%91%8B;Solution+Architect+%7C+Senior+SRE;Building+secure%2C+scalable+cloud+systems" alt="Typing SVG" />
 
-# Saiful Khan
+# Saiful Rub
 
 ### Solution Architect · Senior DevOps / SRE · Cloud Architect
 
