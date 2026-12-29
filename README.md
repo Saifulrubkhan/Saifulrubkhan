@@ -1,252 +1,123 @@
-<div align="center">
+<a href="https://khansaiful.com">
+  <img src="assets/banner.svg" width="100%" alt="Saiful Rub, DevOps Engineer and AWS Solutions Architect in Edmonton, Canada. Open to work. The diagram shows how khansaiful.com runs on AWS.">
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Saiful+Rub+%F0%9F%91%8B;Solution+Architect+%7C+Senior+SRE;Building+secure%2C+scalable+cloud+systems" alt="Typing SVG" />
+<p align="center">
+  <a href="https://khansaiful.com"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flqwo3tc3q5.execute-api.us-east-1.amazonaws.com%2Fprod%2Fapi%2Fvisitor&query=%24.views&label=visits%20to%20my%20site&color=146c43&labelColor=0b1f3a&style=for-the-badge" alt="Live visit count of khansaiful.com"></a>
+  <a href="https://github.com/Saifulrubkhan/Saiful_CloudResumeWebsite/commits/main"><img src="https://img.shields.io/github/last-commit/Saifulrubkhan/Saiful_CloudResumeWebsite/main?label=last%20update&color=8c1d3f&labelColor=0b1f3a&style=for-the-badge" alt="When khansaiful.com was last updated"></a>
+</p>
 
-# Saiful Rub
+<p align="center">
+  <b><a href="https://khansaiful.com">Website</a></b> &nbsp;·&nbsp;
+  <b><a href="https://khansaiful.com/resume.html">Resume</a></b> &nbsp;·&nbsp;
+  <b><a href="https://www.linkedin.com/in/saiful-rub-29810426b/">LinkedIn</a></b> &nbsp;·&nbsp;
+  <b><a href="https://khansaiful.com/#footer">Contact me</a></b>
+</p>
 
-### Solution Architect · Senior DevOps / SRE · Cloud Architect
+## Hi, I'm Saiful 👋
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-khansaiful.com-0ea5e9?style=for-the-badge&labelColor=0f172a)](https://khansaiful.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saiful-khan-29810426b/)
-[![GitHub](https://img.shields.io/badge/GitHub-@Saifulrubkhan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saifulrubkhan)
-[![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=232F3E)](https://khansaiful.com)
+I design cloud platforms, automate how they ship, and keep them running in production. I care most about security, cost, and leaving behind systems the next team can operate.
 
-<br/>
+**The visit number above is real.** It comes from a Lambda function and a DynamoDB table I built for [khansaiful.com](https://khansaiful.com), the site drawn in the banner.
 
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+I'm open to **Solutions Architect**, **Senior DevOps / SRE** and cloud engineering roles.
 
-</div>
+## What I changed at Wood Mackenzie
 
----
+| 70% | 5,500 | 85% | 12 |
+|:---:|:---:|:---:|:---:|
+| lower source control tooling cost | repositories moved to GitHub Cloud | faster onboarding for new services | engineers led across North America and India |
 
-## About Me
+The problem, the approach and the outcome for each project are [on my site](https://khansaiful.com/#work).
 
-I design and deliver **production cloud platforms** — identity & access, edge delivery, CI/CD, and serverless data paths — with a focus on security, operability, and cost.
+## Projects you can open
 
-My portfolio site **[khansaiful.com](https://khansaiful.com)** is a live AWS Cloud Resume Challenge build (not a static brochure): hosting, HTTPS, DNS, serverless APIs, and automated deploys.
+<table>
+<tr>
+<td width="50%">
+  <a href="https://khansaiful.com/aws_employee_management.html"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/employee-dark.svg">
+    <img src="assets/employee-light.svg" width="100%" alt="Employee app architecture: CloudFront and S3 serve the app, Cognito signs users in, and API Gateway calls five Lambda functions backed by DynamoDB">
+  </picture></a>
+</td>
+<td width="50%">
+  <h3>AWS Employee Management</h3>
+  A serverless app with real sign-in: Cognito, API Gateway, five Lambda functions and DynamoDB, with alarms when something breaks.<br><br>
+  <a href="https://khansaiful.com/aws_employee_management.html"><b>How it works</b></a> &nbsp;·&nbsp; <a href="https://github.com/Saifulrubkhan/aws_employee_management_project"><b>Code</b></a>
+</td>
+</tr>
+<tr>
+<td>
+  <a href="https://khansaiful.com/aws_serverless_crud.html"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/crud-dark.svg">
+    <img src="assets/crud-light.svg" width="100%" alt="Serverless CRUD architecture: API Gateway calls Lambda, which uses DynamoDB and logs to CloudWatch, all provisioned by Terraform from GitHub Actions">
+  </picture></a>
+</td>
+<td>
+  <h3>Serverless CRUD with Terraform</h3>
+  A complete API where every AWS resource is written as code. Push to GitHub, and Terraform builds it.<br><br>
+  <a href="https://khansaiful.com/aws_serverless_crud.html"><b>How it works</b></a> &nbsp;·&nbsp; <a href="https://github.com/Saifulrubkhan/aws-serverless-crud-terraform-tuned"><b>Code</b></a>
+</td>
+</tr>
+<tr>
+<td>
+  <a href="https://khansaiful.com/s3_security_challenge.html"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/s3-dark.svg">
+    <img src="assets/s3-light.svg" width="100%" alt="S3 security result: public and CloudShell requests are refused, and only the Lambda role can read the encrypted bucket over HTTPS">
+  </picture></a>
+</td>
+<td>
+  <h3>S3 Security Challenge</h3>
+  I took a deliberately vulnerable bucket and locked it down. Public requests now stop at the door, and only one least-privilege role gets in.<br><br>
+  <a href="https://khansaiful.com/s3_security_challenge.html"><b>How it works</b></a>
+</td>
+</tr>
+</table>
 
-- 🔭 Cloud architecture, platform engineering, and reliable delivery pipelines
-- 🌐 Live portfolio: **[khansaiful.com](https://khansaiful.com)**
-- 🛠️ AWS · Azure · Kubernetes · Terraform · GitHub Actions · Python
-- 📌 Open to **Solutions Architect**, **Senior DevOps/SRE**, and cloud engineering roles
+**Also:** [Multi-Region AWS deployment](https://nextwork.ai/radiant_cyan_daring_clementine/docs/596362ad-0e33-40be-95a1-8f2b201dd44e), with traffic distribution and failover across regions.
 
----
+<details>
+<summary><b>How khansaiful.com deploys without storing any AWS keys</b></summary>
+<br>
 
-## Live architecture — [khansaiful.com](https://khansaiful.com)
+GitHub Actions uses **OIDC federation** instead of long-lived access keys kept in GitHub secrets.
 
 ```mermaid
 flowchart LR
-  user([User]) --> r53[Route 53]
-  r53 --> cf[CloudFront + ACM]
-  cf --> s3[S3 static site]
-  user --> api[API Gateway]
-  api --> lambda[Lambda]
-  lambda --> ddb[(DynamoDB)]
-  dev([Developer]) --> gh[GitHub]
-  gh --> gha[Actions + OIDC]
-  gha --> s3
-  gha --> cf
+  push["Push to main"] --> gha["GitHub Actions"]
+  gha --> token["Short-lived<br/>OIDC token"]
+  token --> role["IAM role<br/>trusted for this repo"]
+  role --> temp["Temporary<br/>AWS credentials"]
+  temp --> s3["S3 sync"]
+  temp --> cf["CloudFront<br/>invalidation"]
 ```
 
-| Layer | What it does |
+| Piece | What it does |
 |---|---|
-| **Edge** | Route 53 → CloudFront + ACM → S3 (OAC, HTTPS) |
-| **Serverless** | API Gateway → Lambda → DynamoDB (visitor count + contact) |
-| **Delivery** | GitHub Actions + OIDC → S3 sync + CloudFront invalidation |
-| **Next** | Terraform IaC migration **in progress** |
-
-[![Live Site](https://img.shields.io/badge/Live_Site-khansaiful.com-22c55e?style=for-the-badge&logo=vercel&logoColor=white&labelColor=14532d)](https://khansaiful.com)
-[![Website Repo](https://img.shields.io/badge/Repo-Saiful_CloudResumeWebsite-181717?style=for-the-badge&logo=github)](https://github.com/Saifulrubkhan/Saiful_CloudResumeWebsite)
-[![Visitor API](https://img.shields.io/badge/Repo-Cloud--Resume--Backend-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=232F3E)](https://github.com/Saifulrubkhan/Cloud-Resume-Backend)
-[![Contact API](https://img.shields.io/badge/Repo-cloud--resume--api-7C3AED?style=for-the-badge&logo=amazonapigateway&logoColor=white)](https://github.com/Saifulrubkhan/cloud-resume-api)
-
----
-
-## Security — GitHub Actions ↔ AWS via OIDC
-
-Deploys to [khansaiful.com](https://khansaiful.com) use **OIDC federation**, not long-lived `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` stored in GitHub secrets.
-
-```mermaid
-flowchart LR
-  push[Push to main] --> gha[GitHub Actions]
-  gha --> token[Short-lived OIDC token]
-  token --> idp[IAM OIDC provider<br/>token.actions.githubusercontent.com]
-  idp --> role[AssumeRoleWithWebIdentity]
-  role --> temp[Temporary AWS creds]
-  temp --> s3[S3 sync]
-  temp --> cf[CloudFront invalidation]
-```
-
-| Piece | Role |
-|---|---|
-| **GitHub OIDC** | Workflow requests `id-token: write`; GitHub mints a short-lived JWT for the job |
+| **GitHub OIDC** | The workflow asks for `id-token: write`, and GitHub issues a short-lived token for that job |
 | **IAM identity provider** | Trusts `token.actions.githubusercontent.com` |
-| **IAM deploy role** | Trust policy scoped to this repo (and usually `ref:refs/heads/main`) |
-| **`configure-aws-credentials`** | Exchanges the OIDC token for temporary credentials via `AssumeRoleWithWebIdentity` |
-| **Secrets kept** | Only non-credential config: `AWS_ROLE_ARN`, `S3_BUCKET`, `CLOUDFRONT_DISTRIBUTION_ID` |
+| **IAM deploy role** | Its trust policy decides which repository can use it |
+| **`configure-aws-credentials`** | Exchanges the token for temporary credentials with `AssumeRoleWithWebIdentity` |
 
-**Why it matters:** no standing access keys in the repo, credentials expire when the job ends, and the trust policy can lock assume-role to a single repository and branch — least privilege for CI/CD.
+The credentials expire on their own, so there is no standing key to leak. [Read the full guide with screenshots](https://khansaiful.com/github.html).
+</details>
 
-Write-up with screenshots → [khansaiful.com/github.html](https://khansaiful.com/github.html)
+## Toolbox
 
----
+| | |
+|---|---|
+| **Cloud** | AWS, Azure, Google Cloud |
+| **Platform** | Kubernetes, Docker, Linux |
+| **Infrastructure as code** | Terraform, Ansible |
+| **CI/CD and quality** | GitHub Actions, Jenkins, SonarQube, JFrog Artifactory |
+| **Observability** | Prometheus, CloudWatch |
+| **Languages** | Python, Java |
 
-## Experience & strengths
+**Certified:** AWS Cloud Practitioner, AWS AI Practitioner, KCNA, CCNA<br>
+**Studying for:** AWS Solutions Architect – Associate and Professional, CKA
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Let's talk
 
-### 🧭 What I build
+Need someone who can design it, automate it and keep it running? **[Send me a message](https://khansaiful.com/#footer)**, connect on **[LinkedIn](https://www.linkedin.com/in/saiful-rub-29810426b/)**, or **[email me](mailto:rubsaiful@gmail.com)**.
 
-- Secure AWS / Azure architectures for scalable systems  
-- CI/CD and automation across environments  
-- Kubernetes, Docker, and cloud-native platform design  
-- Platform engineering with operational excellence  
-
-</td>
-<td width="50%" valign="top">
-
-### 💪 How I work
-
-- Architecture trade-offs: security, cost, reliability  
-- Least-privilege IAM, OIDC federation, edge hardening  
-- Serverless APIs and event-driven patterns  
-- Clear docs so systems stay operable after go-live  
-
-</td>
-</tr>
-</table>
-
----
-
-## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ☁️ AWS Cloud Resume Challenge
-**[khansaiful.com](https://khansaiful.com)**
-
-Production portfolio: Vite → S3/CloudFront, Route 53, Lambda visitor counter, contact API, GitHub Actions OIDC.
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square&logo=amazonaws&logoColor=white)
-![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
-
-[Open live site →](https://khansaiful.com)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Multi-Region AWS Deployment
-
-Resilient traffic distribution and failover patterns across regions.
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![HA](https://img.shields.io/badge/High_Availability-22c55e?style=flat-square)
-
-[View project →](https://nextwork.ai/radiant_cyan_daring_clementine/docs/596362ad-0e33-40be-95a1-8f2b201dd44e)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ Amazon EKS Backend
-
-Containerized workloads on Kubernetes with secure AWS integration.
-
-![EKS](https://img.shields.io/badge/EKS-FF9900?style=flat-square&logo=amazoneks&logoColor=white)
-![K8s](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-[View project →](https://github.com/Saifulrubkhan/aws-cloud-projects/blob/main/05-containers-compute/29-k8s-backend/aws-compute-eks4.md)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Agent Application
-
-Full-stack AI app (Spring AI + Angular) for documents and automation workflows.
-
-![Spring](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square)
-
-[View project →](https://github.com/Saifulrubkhan/ai-agent-spring-boot-angular.git)
-
-</td>
-</tr>
-</table>
-
----
-
-## Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,kubernetes,docker,terraform,linux,githubactions,jenkins,python,java,git&theme=dark" alt="Tech stack icons" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube"/>
-  <img src="https://img.shields.io/badge/JFrog-Artifactory-41BF47?style=for-the-badge&logo=jfrog&logoColor=white" alt="JFrog"/>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
-</p>
-
----
-
-## Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=232F3E" alt="AWS SAA"/>
-  <img src="https://img.shields.io/badge/AWS-AI_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=232F3E" alt="AWS AI"/>
-  <img src="https://img.shields.io/badge/KCNA-Cloud_Native-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="KCNA"/>
-  <img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA"/>
-</p>
-
-<p align="center">
-  📄 More on my resume → <a href="https://khansaiful.com/resume.html"><b>khansaiful.com/resume.html</b></a>
-</p>
-
----
-
-## GitHub snapshot
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Saifulrubkhan&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=F472B6&text_color=E5E7EB&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saifulrubkhan&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E5E7EB" alt="Top languages" />
-</div>
-
-<div align="center">
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Saifulrubkhan&theme=radical&hide_border=true&background=0D1117" alt="GitHub streak" />
-</div>
-
----
-
-## Let’s connect
-
-<div align="center">
-
-Looking for a Solutions Architect or Senior DevOps/SRE who can design cloud systems, automate delivery, and keep platforms production-ready? Let’s talk.
-
-[![Portfolio](https://img.shields.io/badge/🌐_khansaiful.com-0ea5e9?style=for-the-badge&labelColor=0f172a)](https://khansaiful.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saiful-khan-29810426b/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rubsaiful@gmail.com)
-
-<br/>
-
-**Build once. Operate safely. Improve continuously.**
-
-</div>
+*Build once. Operate safely. Improve continuously.*
