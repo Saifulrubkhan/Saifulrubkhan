@@ -1,7 +1,7 @@
 <a href="https://khansaiful.com">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-phone.svg">
-  <img src="assets/banner.svg" width="100%" alt="Saiful Rub, DevOps Engineer and AWS Solutions Architect in Edmonton, Canada. Open to work. The picture shows a cloud platform in four layers: edge, compute, data, and the code that builds all of it.">
+  <source media="(max-width: 600px)" srcset="assets/platform-banner-phone.svg">
+  <img src="assets/platform-banner.svg" width="100%" alt="Saiful Rub, DevOps Engineer and AWS Solutions Architect in Edmonton, Canada. Open to work. The picture shows a cloud platform in four layers: edge, compute, data, and the code that builds all of it.">
 </picture>
 </a>
 
