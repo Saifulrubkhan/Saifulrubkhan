@@ -1,7 +1,9 @@
-<a href="https://khansaiful.com"><picture>
+<a href="https://khansaiful.com">
+<picture>
   <source media="(max-width: 600px)" srcset="assets/banner-phone.svg">
   <img src="assets/banner.svg" width="100%" alt="Saiful Rub, DevOps Engineer and AWS Solutions Architect in Edmonton, Canada. Open to work. The picture shows a cloud platform in four layers: edge, compute, data, and the code that builds all of it.">
-</picture></a>
+</picture>
+</a>
 
 <p align="center">
   <a href="https://khansaiful.com"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flqwo3tc3q5.execute-api.us-east-1.amazonaws.com%2Fprod%2Fapi%2Fvisitor&query=%24.views&label=visits%20to%20my%20site&color=146c43&labelColor=0b1f3a&style=for-the-badge" alt="Live visit count of khansaiful.com"></a>
@@ -89,10 +91,12 @@ The credentials expire on their own, so there is no standing key to leak. [Read 
 
 ### AWS Employee Management
 
-<a href="https://khansaiful.com/aws_employee_management.html"><picture>
+<a href="https://khansaiful.com/aws_employee_management.html">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/employee-dark.svg">
   <img src="assets/employee-light.svg" align="right" width="430" alt="Employee app architecture: CloudFront and S3 serve the app, Cognito signs users in, and API Gateway calls five Lambda functions backed by DynamoDB">
-</picture></a>
+</picture>
+</a>
 
 A serverless app with real sign-in: Cognito, API Gateway, five Lambda functions and DynamoDB, with alarms when something breaks.
 
@@ -102,10 +106,12 @@ A serverless app with real sign-in: Cognito, API Gateway, five Lambda functions 
 
 ### Serverless CRUD with Terraform
 
-<a href="https://khansaiful.com/aws_serverless_crud.html"><picture>
+<a href="https://khansaiful.com/aws_serverless_crud.html">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/crud-dark.svg">
   <img src="assets/crud-light.svg" align="right" width="430" alt="Serverless CRUD architecture: API Gateway calls Lambda, which uses DynamoDB and logs to CloudWatch, all provisioned by Terraform from GitHub Actions">
-</picture></a>
+</picture>
+</a>
 
 A complete API where every AWS resource is written as code. Push to GitHub, and Terraform builds it.
 
@@ -115,10 +121,12 @@ A complete API where every AWS resource is written as code. Push to GitHub, and 
 
 ### S3 Security Challenge
 
-<a href="https://khansaiful.com/s3_security_challenge.html"><picture>
+<a href="https://khansaiful.com/s3_security_challenge.html">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/s3-dark.svg">
   <img src="assets/s3-light.svg" align="right" width="430" alt="S3 security result: public and CloudShell requests are refused, and only the Lambda role can read the encrypted bucket over HTTPS">
-</picture></a>
+</picture>
+</a>
 
 I took a deliberately vulnerable bucket and locked it down. Public requests now stop at the door, and only one least-privilege role gets in.
 
