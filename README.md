@@ -24,9 +24,10 @@ I'm open to **Solutions Architect**, **Senior DevOps / SRE** and cloud engineeri
 
 ## What I changed at Wood Mackenzie
 
-| 70% | 5,500 | 85% | 12 |
-|:---:|:---:|:---:|:---:|
-| lower source control tooling cost | repositories moved to GitHub Cloud | faster onboarding for new services | engineers led across North America and India |
+- **70%** lower source control tooling cost
+- **5,500** repositories moved to GitHub Cloud
+- **85%** faster onboarding for new services
+- **12** engineers led across North America and India
 
 The problem, the approach and the outcome for each project are [on my site](https://khansaiful.com/#work).
 
@@ -104,7 +105,7 @@ The credentials expire on their own, so there is no standing key to leak. [Read 
 
 ## Toolbox
 
-| | |
+| Area | Tools |
 |---|---|
 | **Cloud** | AWS, Azure, Google Cloud |
 | **Platform** | Kubernetes, Docker, Linux |
