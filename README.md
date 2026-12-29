@@ -143,6 +143,6 @@ I took a deliberately vulnerable bucket and locked it down. Public requests now 
 
 ## Let's talk
 
-Need someone who can design it, automate it and keep it running? **[Send me a message](https://khansaiful.com/#footer)**, connect on **[LinkedIn](https://www.linkedin.com/in/saiful-rub-29810426b/)**, or **[email me](mailto:rubsaiful@gmail.com)**.
+Need someone who can design it, automate it and keep it running? **[Send me a message](https://khansaiful.com/#footer)**, connect on **[LinkedIn](https://www.linkedin.com/in/saiful-rub-29810426b/)**, or **[email me](mailto:srub443@gmail.com)**.
 
 *Build once. Operate safely. Improve continuously.*
